@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Change Paragraph on Click</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <p id="myParagraph">This is the original paragraph text.</p>
+    <button id="changeTextBtn">Click Me</button>
+
+    <script>
+        // Select the button and paragraph
+        const button = document.getElementById("changeTextBtn");
+        const paragraph = document.getElementById("myParagraph");
+
+        // Add click event
+        button.addEventListener("click", () => {
+            paragraph.textContent = "The paragraph text has now been changed!";
+        });
+    </script>
+
+</body>
+</html>
